@@ -2,7 +2,7 @@
 
 A Streamlit app to analyse employee sales performance and manage employee records using SQLite.
 
-🔗 **Live App:** [Add your deployed link here](https://your-app-link.streamlit.app)
+🔗 **Live App:** [https://sales-employee-performace-analytics-and-management-system.streamlit.app/]
 
 **Tech Stack:** Python, Streamlit, Pandas, NumPy, Matplotlib, SQLite
 
